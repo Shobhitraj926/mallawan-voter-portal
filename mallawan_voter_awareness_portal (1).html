@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mallawan Voter Awareness Portal - neutral voter information and official election resources.">
+<title>Mallawan Voter Awareness Portal</title>
+<style>
+:root{--navy:#12304a;--blue:#1769aa;--saffron:#f2a541;--green:#27845b;--ink:#1d2935;--muted:#607080;--bg:#f4f7fa;--white:#fff;--line:#dce4eb}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+header{background:linear-gradient(120deg,#12304a,#1769aa);color:#fff;padding:22px 5vw 34px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1100px;margin:auto}
+.brand{font-weight:800;font-size:1.08rem;letter-spacing:.2px}.tag{font-size:.82rem;opacity:.9}
+.hero{max-width:1100px;margin:30px auto 0}.hero h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.12;margin:8px 0 12px}.hero p{max-width:680px;color:#eaf3fb;margin:0}
+.pill{display:inline-block;background:#ffffff20;border:1px solid #ffffff55;border-radius:99px;padding:5px 12px;font-size:.82rem}
+nav{background:#fff;border-bottom:1px solid var(--line);padding:10px 5vw;position:sticky;top:0;z-index:5}
+.navinner{max-width:1100px;margin:auto;display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:var(--navy);text-decoration:none;font-size:.9rem;font-weight:700}nav a:hover{text-decoration:underline}
+main{max-width:1100px;margin:28px auto;padding:0 20px}
+.notice{background:#fff8e9;border:1px solid #f2d6a2;border-left:5px solid var(--saffron);padding:14px 17px;border-radius:10px;margin-bottom:24px}
+h2{color:var(--navy);font-size:1.55rem;margin:0 0 14px}.sub{color:var(--muted);margin-top:-8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:16px;margin:18px 0 30px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:19px;box-shadow:0 4px 14px #16324a0a}
+.icon{width:40px;height:40px;display:grid;place-items:center;background:#eaf3fb;border-radius:11px;font-size:1.25rem;margin-bottom:10px}
+.card h3{margin:0 0 5px;color:var(--navy);font-size:1.08rem}.card p{margin:0 0 14px;color:var(--muted);font-size:.92rem}
+.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;border-radius:8px;padding:9px 13px;font-weight:700;font-size:.88rem}.btn:hover{filter:brightness(.92)}
+.btn.secondary{background:#edf3f8;color:var(--navy);border:1px solid var(--line)}
+.steps{padding-left:22px}.steps li{margin:8px 0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.callout{background:#eaf5ef;border:1px solid #c8e5d4;border-radius:12px;padding:17px}
+footer{background:var(--navy);color:#eaf3fb;padding:24px 5vw;margin-top:36px;font-size:.88rem}
+.footerinner{max-width:1100px;margin:auto;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+small{color:var(--muted)}footer small{color:#d3e0ea}
+a:focus,button:focus{outline:3px solid #f2a541;outline-offset:3px}
+@media(max-width:600px){.top{align-items:flex-start;flex-direction:column}.hero{margin-top:22px}nav{position:static}.navinner{gap:12px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div class="brand">🗳️ Mallawan Voter Awareness Portal</div>
+    <div class="tag">Neutral information • निष्पक्ष जानकारी</div>
+  </div>
+  <section class="hero">
+    <span class="pill">मतदाता जागरूकता | Voter Awareness</span>
+    <h1>Your Vote. Your Voice.<br>आपका वोट, आपकी आवाज़।</h1>
+    <p>Find official voter services, understand the voting process and learn how to report election-related concerns. यह पोर्टल केवल जानकारी के लिए है; यहाँ वोट नहीं डाला जाता।</p>
+  </section>
+</header>
+<nav aria-label="Main navigation">
+  <div class="navinner">
+    <a href="#services">Voter Services</a><a href="#how">How to Vote</a><a href="#complaints">Help & Complaints</a><a href="#about">About</a>
+  </div>
+</nav>
+<main>
+  <div class="notice">
+    <strong>महत्वपूर्ण सूचना | Important:</strong>
+    यह एक स्वतंत्र जागरूकता वेबसाइट है, भारत निर्वाचन आयोग की आधिकारिक वेबसाइट नहीं। इस पोर्टल पर वोट डालने, वोट बदलने या चुनाव परिणाम प्रमाणित करने की सुविधा नहीं है। आधिकारिक सेवाओं के लिए नीचे दिए गए सरकारी लिंक खोलें।
+  </div>
+
+  <section id="services">
+    <h2>मतदाता सेवाएँ | Voter Services</h2>
+    <p class="sub">सरकारी सेवाओं तक पहुँचने के लिए आधिकारिक लिंक इस्तेमाल करें।</p>
+    <div class="grid">
+      <article class="card"><div class="icon">🔎</div><h3>मतदाता सूची में नाम खोजें</h3><p>Search your name in the electoral roll using the official voter services portal.</p><a class="btn" href="https://voters.eci.gov.in/" target="_blank" rel="noopener">Open ECI Portal ↗</a></article>
+      <article class="card"><div class="icon">🪪</div><h3>नया पंजीकरण / सुधार</h3><p>Apply for voter registration or request eligible corrections through official services.</p><a class="btn" href="https://voters.eci.gov.in/" target="_blank" rel="noopener">Registration & Forms ↗</a></article>
+      <article class="card"><div class="icon">📍</div><h3>मतदान केंद्र की जानकारी</h3><p>Find polling-station details and voter information through official election services.</p><a class="btn" href="https://electoralsearch.eci.gov.in/" target="_blank" rel="noopener">Electoral Search ↗</a></article>
+      <article class="card"><div class="icon">📞</div><h3>हेल्पलाइन 1950</h3><p>For voter-related information, contact the Election Commission helpline.</p><a class="btn" href="https://www.eci.gov.in/" target="_blank" rel="noopener">ECI Website ↗</a></article>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>वोट कैसे डालें? | How to Vote</h2>
+    <div class="two">
+      <div class="card">
+        <ol class="steps">
+          <li>मतदाता सूची में अपना नाम और विवरण जाँचें।</li>
+          <li>अपने मतदान केंद्र की जानकारी पहले से प्राप्त करें।</li>
+          <li>निर्वाचन आयोग द्वारा मान्य पहचान दस्तावेज साथ ले जाएँ।</li>
+          <li>मतदान केंद्र पर अधिकारियों के निर्देशों का पालन करें।</li>
+          <li>EVM पर अपनी पसंद के उम्मीदवार के सामने बटन दबाएँ और VVPAT पर्ची को निर्धारित खिड़की में देखें।</li>
+        </ol>
+      </div>
+      <div class="card">
+        <ol class="steps">
+          <li>Check your name and details in the electoral roll.</li>
+          <li>Find your designated polling station in advance.</li>
+          <li>Carry an identification document accepted by the Election Commission.</li>
+          <li>Follow the instructions of polling officials.</li>
+          <li>Press the button beside your chosen candidate on the EVM and verify the VVPAT slip in the viewing window.</li>
+        </ol>
+        <small>Always follow the latest instructions issued by the Election Commission.</small>
+      </div>
+    </div>
+  </section>
+
+  <section id="complaints" style="margin-top:30px">
+    <h2>सहायता और शिकायत | Help & Complaints</h2>
+    <div class="grid">
+      <article class="card"><div class="icon">🚩</div><h3>चुनाव आचार संहिता उल्लंघन</h3><p>Report suspected election-code violations through the official C-Vigil channel, where applicable.</p><a class="btn" href="https://www.eci.gov.in/" target="_blank" rel="noopener">Official ECI Information ↗</a></article>
+      <article class="card"><div class="icon">🧾</div><h3>शिकायत दर्ज करने की जानकारी</h3><p>For an election-related concern, contact the relevant election official or use official ECI channels.</p><a class="btn" href="https://www.eci.gov.in/" target="_blank" rel="noopener">Contact ECI ↗</a></article>
+      <article class="card"><div class="icon">📚</div><h3>EVM और VVPAT</h3><p>Read official explanations about electronic voting machines and voter-verifiable paper audit trail.</p><a class="btn" href="https://www.eci.gov.in/" target="_blank" rel="noopener">Learn More ↗</a></article>
+    </div>
+  </section>
+
+  <section id="about" class="callout">
+    <h2>इस पोर्टल के बारे में | About this Portal</h2>
+    <p><strong>Mallawan Voter Awareness Portal</strong> is an independent, non-partisan information project intended to help people find official voter resources. यह किसी राजनीतिक दल, उम्मीदवार या सरकारी विभाग का आधिकारिक पोर्टल नहीं है।</p>
+    <p><strong>Privacy:</strong> यह demo वेबसाइट कोई नाम, मोबाइल नंबर, पहचान-पत्र, वोट की पसंद या अन्य व्यक्तिगत जानकारी एकत्र नहीं करती। किसी भी अनजान व्यक्ति को OTP या पहचान संबंधी जानकारी साझा न करें।</p>
+  </section>
+</main>
+<footer>
+  <div class="footerinner">
+    <div><strong>Mallawan Voter Awareness Portal</strong><br><small>मतदाता जागरूकता • निष्पक्ष जानकारी</small></div>
+    <div><small>Official information: <a style="color:#fff" href="https://www.eci.gov.in/" target="_blank" rel="noopener">Election Commission of India</a></small><br><small>Independent awareness portal — not an official government website.</small></div>
+  </div>
+</footer>
+</body>
+</html>
